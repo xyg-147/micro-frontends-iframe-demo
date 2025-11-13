@@ -1,0 +1,10 @@
+{
+  "name": "micro-frontends-iframe-demo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "serve:host": "npx http-server ./host -p 5000 -a 127.0.0.1",
+    "serve:react": "npx http-server ./react-micro -p 5001 -a 127.0.0.1"
+    ,"serve:angular": "npx http-server ./angular-micro -p 5002 -a 127.0.0.1"
+  }
+}
